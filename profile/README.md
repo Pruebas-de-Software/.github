@@ -30,7 +30,12 @@ Enlaces a repositorios de ejercicios
 
 - [⮞ Validación y Verficación](https://github.com/Pruebas-de-Software/VerificacionVsValidacion)
 
+## 🔹 Testing aumentado con Inteligencia Artificial
+La ingeniería de software moderna exige ciclos de entrega cada vez más rápidos y rigurosos. Al integrar IA generativa y prácticas de prompt engineering con testing automatizado y herramientas de última generación, ampliamos la cobertura y reducimos el tiempo de detección de defectos sin sacrificar la calidad.
 
+- [⮞ AI-augmented testing](https://github.com/Pruebas-de-Software/supercharge-testing-with-ai)
+- [⮞ Superpowers ](https://github.com/Pruebas-de-Software/superpowers) es una metodología completa de desarrollo de software para tus agentes de codificación, construida sobre un conjunto de habilidades combinables y algunas instrucciones iniciales que garantizan que tu agente las utilice.
+  
 ## 🔹 Pruebas Unitarias
 Introducción a Unit Testing, comenzando con ejemplos prácticos en Java y Python.
 
@@ -84,13 +89,6 @@ El API Testing (pruebas de API) es un tipo de prueba de software que verifica la
 
 - Caso Básico, aplicación de la metodología **Test Driven Development** (Desarrollo guiado por pruebas) a un problema sencillo, reforzando la importancia de construir primero las pruebas antes del código.
    - [⮞ TDD Unit Test](https://github.com/Pruebas-de-Software/Unittest-Basico)
-
-
-## 🔹 Testing aumentado con Inteligencia Artificial
-La ingeniería de software moderna exige ciclos de entrega cada vez más rápidos y rigurosos. Al integrar IA generativa y prácticas de prompt engineering con testing automatizado y herramientas de última generación, ampliamos la cobertura y reducimos el tiempo de detección de defectos sin sacrificar la calidad.
-
-- [⮞ AI-augmented testing](https://github.com/Pruebas-de-Software/supercharge-testing-with-ai)
-- [⮞ Superpowers ](https://github.com/Pruebas-de-Software/superpowers) es una metodología completa de desarrollo de software para tus agentes de codificación, construida sobre un conjunto de habilidades combinables y algunas instrucciones iniciales que garantizan que tu agente las utilice.
 
 ## 🔹 Testing de mutaciones
 Las **pruebas de mutación** evalúan la eficacia del conjunto de pruebas insertando pequeñas fallas en los programas y midiendo la capacidad del conjunto de pruebas para detectarlas.
